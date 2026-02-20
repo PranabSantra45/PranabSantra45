@@ -53,6 +53,7 @@ Most Preferbly, Python
 ![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=google-ads&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Jupyter Notenook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Play Console](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=google-play&logoColor=white)
 
 
@@ -60,7 +61,7 @@ Most Preferbly, Python
 
 ## 📊 GitHub Stats
 
-![Pranab's GitHub stats](https://github-readme-stats.vercel.app/api?username=PranabSantra45&show_icons=true&theme=radical)  
+![Pranab's GitHub stats](https://github.com/PranabSantra45/api?username=PranabSantra45&show_icons=true&theme=radical)  
 ![Streak Stats](https://streak-stats.demolab.com?user=PranabSantra45&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PranabSantra45&layout=compact&theme=merko)
 
