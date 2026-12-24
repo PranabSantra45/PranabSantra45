@@ -102,7 +102,7 @@ class Pranab:
 </p>
 
 <p align="center">
-  <img src="./assets/quantum-divider.svg" alt="" width="100%" />
+  <img src="./quantum-divider.svg" alt="" width="100%" />
 </p>
 
 ## 🚀 Featured Experiments & Projects
@@ -132,5 +132,5 @@ class Pranab:
 </p>
 
 <p align="center">
-  <img src="./assets/quantum-footer.svg" alt="Let's innovate across dimensions" width="100%" />
+  <img src="./quantum-footer.svg" alt="Let's innovate across dimensions" width="100%" />
 </p>
