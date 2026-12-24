@@ -114,7 +114,7 @@ class Pranab:
 | **[EV-Charging-Behaviour](https://github.com/PranabSantra45/EV-Charging-Behaviour)** | EV charging data analysis, ML prediction model & web application |
 
 <p align="center">
-  <img src="./assets/quantum-divider.svg" alt="" width="100%" />
+  <img src="./quantum-divider.svg" alt="" width="100%" />
 </p>
 
 ## 📊 Telemetry & GitHub Stats
