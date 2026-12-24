@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,45:0B1229,80:1E1B4B,100:3B0764&height=220&section=header&text=Pranab%20Santra&fontSize=52&fontColor=E0F2FE&fontAlignY=38&desc=Quantum%20Physics%20%C2%B7%20AI%2FML%20%C2%B7%20Astroinformatics%20%C2%B7%20M365%20Admin&descSize=16&descAlignY=60&animation=fadeIn" alt="Pranab Santra" width="100%" />
+  <img src="./quantum-banner.svg" alt="Pranab Santra — Quantum Physics, AI/ML & Astroinformatics" width="100%" />
 </p>
 
 <p align="center">
@@ -16,12 +16,10 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1229,30:38BDF8,50:A78BFA,70:22D3EE,100:0B1229&height=2" width="100%" alt="" />
+  <img src="./quantum-divider.svg" alt="" width="100%" />
 </p>
 
 ## 🌌 About Me
-
-> `iℏ ∂ψ/∂t = Ĥψ` &nbsp;·&nbsp; `|0⟩ ──[H]──●── (|00⟩ + |11⟩) / √2`
 
 ```python
 class Pranab:
@@ -30,7 +28,7 @@ class Pranab:
         self.focus     = ["Quantum Physics", "Quantum Computing", "AI / ML", "Astroinformatics"]
         self.languages = ["Python", "C", "Java", "JavaScript", "HTML5", "CSS3"]
         self.goal      = "Quantum Computing / AI Research Engineer"
-        self.fun_fact  = "Thinks about entanglement, time travel & black holes between deployments"
+        self.fun_fact  = "Thinks about entanglement & black holes between deployments"
 ```
 
 <p align="center">
@@ -42,7 +40,7 @@ class Pranab:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1229,30:38BDF8,50:A78BFA,70:22D3EE,100:0B1229&height=2" width="100%" alt="" />
+  <img src="./quantum-divider.svg" alt="" width="100%" />
 </p>
 
 ## 🛠️ Languages & Tech Constellation
@@ -104,7 +102,7 @@ class Pranab:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1229,30:38BDF8,50:A78BFA,70:22D3EE,100:0B1229&height=2" width="100%" alt="" />
+  <img src="./assets/quantum-divider.svg" alt="" width="100%" />
 </p>
 
 ## 🚀 Featured Experiments & Projects
@@ -116,7 +114,7 @@ class Pranab:
 | **[EV-Charging-Behaviour](https://github.com/PranabSantra45/EV-Charging-Behaviour)** | EV charging data analysis, ML prediction model & web application |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1229,30:38BDF8,50:A78BFA,70:22D3EE,100:0B1229&height=2" width="100%" alt="" />
+  <img src="./assets/quantum-divider.svg" alt="" width="100%" />
 </p>
 
 ## 📊 Telemetry & GitHub Stats
@@ -134,5 +132,5 @@ class Pranab:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,25:1E1B4B,60:0B1229,100:050814&height=120&section=footer&text=Somewhere,%20something%20incredible%20is%20waiting%20to%20be%20known.&fontSize=15&fontColor=BAE6FD&fontAlignY=68&animation=twinkling" width="100%" alt="Let's innovate across dimensions" />
+  <img src="./assets/quantum-footer.svg" alt="Let's innovate across dimensions" width="100%" />
 </p>
